@@ -1,6 +1,6 @@
 /* ====== ДАННЫЕ САЙТА ======
    Файл генерируется админкой (admin.html). Можно править и вручную — структура та же.
-   Обновлено: 01.12.2026, 11:35:40 (Новосибирск) */
+   Обновлено: 01.12.2026, 11:40:12 (Новосибирск) */
 
 const SITE = {
   "name": "Тагай",
@@ -437,7 +437,6 @@ const TEAM = [
     ],
     "imgs": [
       "img/atalyk.jpg",
-      "img/atalyk-w2.jpg",
       "img/atalyk-d.jpg"
     ]
   },
@@ -481,8 +480,7 @@ const TEAM = [
     ],
     "imgs": [
       "img/akylai-w.jpg",
-      "img/akylai.jpg",
-      "img/akylai-2.jpg"
+      "img/akylai.jpg"
     ]
   },
   {
@@ -502,8 +500,7 @@ const TEAM = [
     ],
     "imgs": [
       "img/akzhol-w.jpg",
-      "img/akzhol.jpg",
-      "img/akzhol-2.jpg"
+      "img/akzhol.jpg"
     ]
   },
   {
@@ -522,7 +519,6 @@ const TEAM = [
     ],
     "imgs": [
       "img/nurdoolot-w.jpg",
-      "img/nurdoolot.jpg",
       "img/nurdoolot-2.jpg"
     ]
   },
@@ -599,7 +595,6 @@ const TEAM = [
     "edu": [],
     "imgs": [
       "img/darya-w.jpg",
-      "img/darya.jpg",
       "img/darya-2.jpg"
     ]
   }
